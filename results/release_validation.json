@@ -1,0 +1,28 @@
+{
+  "manifest": {
+    "totaltext": {
+      "rows": 1206,
+      "blur_rows": 0,
+      "sha256": "6fb522b9794a1ac346033ab66fe8a5476d049c7a4ff4ea95705dc06b44bb5cf9"
+    },
+    "ic15": {
+      "rows": 1482,
+      "blur_rows": 298,
+      "sha256": "cc98adf7b9a5efa4a63d5f2b417358220575fc033d768f186878ceac3349eaea"
+    }
+  },
+  "cache_steps": 20,
+  "online_steps": 20,
+  "prediction_rows": 200,
+  "teacher_cache": {
+    "examples": 17237,
+    "seconds": 9.279611600000003,
+    "storage": "CPU RAM",
+    "feature_dtype": "torch.float32",
+    "logit_dtype": "torch.float16",
+    "enabled": true
+  },
+  "syntax": "passed",
+  "license_original_sha256": "6613736d7a1462d5eee249f0b4f02962d562a34ddde2e12b126165f5c50637d9",
+  "scope": "public-data manifests and release code only"
+}

@@ -1,0 +1,24 @@
+{
+  "recognizer": "abinet",
+  "epochs": 10,
+  "batch_size": 64,
+  "microbatch": 64,
+  "weight_decay": 0.01,
+  "betas": [
+    0.9,
+    0.999
+  ],
+  "amp": false,
+  "lr": 0.0001,
+  "other_lr": 2e-05,
+  "temperature": 2.0,
+  "lambda_feat": 0.5,
+  "lambda_kd": 0.5,
+  "degradation_probability": 0.5,
+  "alpha": 0.75,
+  "refine_iters": null,
+  "fusion_iters": 3,
+  "l2sp": 0.001,
+  "lora_lr": 0.0001,
+  "permutation": false
+}

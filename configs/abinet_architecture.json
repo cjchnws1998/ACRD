@@ -1,0 +1,19 @@
+{
+  "dataset_charset_path": null,
+  "dataset_max_length": 25,
+  "model_vision_attention_mode": "nearest",
+  "full_ckpt": null,
+  "vision": {
+    "checkpoint": null,
+    "attention": "position",
+    "backbone": "transformer",
+    "backbone_ln": 3,
+    "d_model": 512
+  },
+  "language": {
+    "checkpoint": null,
+    "num_layers": 4,
+    "detach": true,
+    "use_self_attn": false
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "Easy": {
+    "lmdb": "data/TextZoom/test/easy",
+    "textzoom": true,
+    "standard": true,
+    "expected": 1616
+  },
+  "Medium": {
+    "lmdb": "data/TextZoom/test/medium",
+    "textzoom": true,
+    "standard": true,
+    "expected": 1410
+  },
+  "Hard": {
+    "lmdb": "data/TextZoom/test/hard",
+    "textzoom": true,
+    "standard": true,
+    "expected": 1343
+  },
+  "IIIT5k": {
+    "lmdb": "data/standard/IIIT5k",
+    "expected": 3000
+  },
+  "SVT": {
+    "lmdb": "data/standard/SVT",
+    "expected": 647
+  },
+  "IC13_1015": {
+    "lmdb": "data/standard/IC13_1015",
+    "expected": 1015
+  },
+  "IC15_2077": {
+    "lmdb": "data/standard/IC15_2077",
+    "expected": 2077
+  },
+  "SVTP": {
+    "lmdb": "data/standard/SVTP",
+    "expected": 645
+  },
+  "CUTE80": {
+    "lmdb": "data/standard/CUTE80",
+    "expected": 288
+  },
+  "Total-Text": {
+    "manifest": "data/realworld_crops/totaltext.csv",
+    "images_root": "data/official/TotalText/Images/Test",
+    "expected": 1206
+  },
+  "ICDAR2015": {
+    "manifest": "data/realworld_crops/ic15.csv",
+    "images_root": "data/official/ch4_test_images",
+    "expected": 1482
+  },
+  "IC15-blur": {
+    "manifest": "data/realworld_crops/ic15.csv",
+    "images_root": "data/official/ch4_test_images",
+    "expected": 298,
+    "blur_only": true
+  }
+}
